@@ -1,0 +1,11 @@
+name: Add assignee to PR
+
+on:
+  pull_request:
+    types: [opened]
+
+jobs:
+  add-assignee-to-pr:
+    uses: masutaka/actions/.github/workflows/add_assignee_to_pr.yml@main
+    permissions:
+      pull-requests: write
